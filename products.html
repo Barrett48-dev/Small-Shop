@@ -13,6 +13,7 @@
 <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
 <header id="site-header" class="site-header"></header>
 <main id="main">
+<!-- Search, category filters, and the live product count. -->
 <section class="container page-head">
   <h1>Products</h1>
   <p class="lead">Browse the catalogue, then tap "Order on WhatsApp" and we will confirm stock and delivery.</p>
@@ -23,10 +24,12 @@
   </div>
   <p id="count" class="muted" aria-live="polite"></p>
 </section>
+<!-- Product cards are generated in js/products.js from the PRODUCTS data. -->
 <section class="container tight">
   <div class="grid" id="product-grid"></div>
 </section>
 
+<!-- Product details open in this accessible native dialog. -->
 <dialog id="product-modal" aria-labelledby="pm-title">
   <div class="pm glass">
     <button class="pm-close" id="pm-close" aria-label="Close product details">&times;</button>

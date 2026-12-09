@@ -13,10 +13,12 @@
 <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
 <header id="site-header" class="site-header"></header>
 <main id="main">
+<!-- Inbox access is protected by the server-side seller login. -->
 <section class="container page-head">
   <h1>Messages</h1>
   <p class="lead">Messages sent from the contact form. Only the shop owner should open this page.</p>
 </section>
+<!-- The login and inbox are toggled by js/admin.js after API requests. -->
 <section class="container tight">
   <form id="login" class="glass form login" novalidate>
     <div class="field"><label for="pw">Admin password</label><input id="pw" type="password" autocomplete="current-password"></div>
